@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { Terminal, Copy, Check, Github, BookOpen, ExternalLink, ShieldAlert } from 'lucide-react';
+import { Terminal, Copy, Check, BookOpen, ExternalLink, ShieldAlert } from 'lucide-react';
+import { Github } from './components/BrandIcons';
 import { CodeBlock } from './components/CodeBlock';
 import { examples } from './data/examples';
 
